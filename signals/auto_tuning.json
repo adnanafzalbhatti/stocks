@@ -1,0 +1,67 @@
+{
+  "start_date": "2025-05-10",
+  "daily_reports": [
+    {
+      "date": "2026-05-09",
+      "day": 15,
+      "today_trades": 10,
+      "today_wr": 50.0,
+      "cumulative_wr": 60.9,
+      "total_trades": 23,
+      "changes_made": 3
+    }
+  ],
+  "parameter_history": [
+    {
+      "date": "2026-05-09",
+      "day": 15,
+      "win_rate": 60.9,
+      "adjustments": {
+        "scalp_atr_multiplier": 0.35,
+        "stop_multiplier": 1.0,
+        "target_multiplier": 1.1,
+        "min_score": 2,
+        "disabled_strategies": [
+          "EMA PULLBACK (Trend)",
+          "GAP & GO (Momentum)",
+          "MACD CROSSOVER"
+        ],
+        "avoid_tickers": [
+          "RGTI",
+          "JOBY",
+          "RIVN",
+          "LCID",
+          "SNAP"
+        ],
+        "favor_direction": "SELL"
+      },
+      "changes": [
+        "\u274c Disabled 'EMA PULLBACK (Trend)' (0.0% WR, 3 trades)",
+        "\ud83d\udcc8 Widened targets to 1.1x ATR (hit rate: 100%)",
+        "\ud83d\udcca Favoring SELL signals (86% vs 50%)"
+      ]
+    }
+  ],
+  "current_adjustments": {
+    "scalp_atr_multiplier": 0.35,
+    "stop_multiplier": 1.0,
+    "target_multiplier": 1.1,
+    "min_score": 2,
+    "disabled_strategies": [
+      "EMA PULLBACK (Trend)",
+      "GAP & GO (Momentum)",
+      "MACD CROSSOVER",
+      "STOCHASTIC REVERSAL",
+      "OPENING RANGE (Gap Up)",
+      "OPENING RANGE (Gap Down)"
+    ],
+    "avoid_tickers": [
+      "RGTI",
+      "JOBY",
+      "RIVN",
+      "LCID",
+      "SNAP"
+    ],
+    "favor_direction": "SELL"
+  }
+}

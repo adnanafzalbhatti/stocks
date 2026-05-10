@@ -1,0 +1,51 @@
+[
+  {
+    "timestamp": "2026-05-10_1109",
+    "days": 29,
+    "tickers": 15,
+    "total_trades": 219,
+    "win_rate": 44.3,
+    "profit_factor": 1.63,
+    "expectancy": 0.102,
+    "total_return": 22.28,
+    "sharpe": 3.69,
+    "max_drawdown": -7.13,
+    "strat_stats": {
+      "RSI BOUNCE (Mean Reversion)": {
+        "trades": 115,
+        "win_rate": 43.5,
+        "avg_pnl": 0.142,
+        "profit_factor": 1.82,
+        "total_pnl": 16.32
+      },
+      "MOMENTUM SCALP (EMA Cross)": {
+        "trades": 51,
+        "win_rate": 41.2,
+        "avg_pnl": 0.058,
+        "profit_factor": 1.31,
+        "total_pnl": 2.94
+      },
+      "REVERSAL SCALP (Liquidation Wick)": {
+        "trades": 24,
+        "win_rate": 41.7,
+        "avg_pnl": 0.033,
+        "profit_factor": 1.24,
+        "total_pnl": 0.78
+      },
+      "REVERSAL SCALP (Rejection Wick)": {
+        "trades": 28,
+        "win_rate": 57.1,
+        "avg_pnl": 0.093,
+        "profit_factor": 2.04,
+        "total_pnl": 2.6
+      },
+      "BREAKOUT SCALP (BB Squeeze)": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "avg_pnl": -0.37,
+        "profit_factor": 0.0,
+        "total_pnl": -0.37
+      }
+    }
+  }
+]

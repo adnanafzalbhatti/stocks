@@ -1,0 +1,568 @@
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$SQ: possibly delisted; no price data found  (period=5d) (Yahoo error = "No data found, symbol may be delisted")
+$SQ: possibly delisted; no price data found  (period=5d) (Yahoo error = "No data found, symbol may be delisted")
+$SQ: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+
+============================================================
+  🤖 Day Trading Agent - 2026-05-01 09:27:44
+============================================================
+
+[1/4] Scanning pre-market movers...
+  Found 12 stocks with significant gaps
+    RIOT: +7.9% gap, 1.2x volume
+    AMD: +5.2% gap, 0.8x volume
+    NVDA: -4.6% gap, 1.3x volume
+    MSFT: -3.9% gap, 2.2x volume
+    SOFI: +3.7% gap, 1.1x volume
+
+[2/4] Building candidate list...
+  Analyzing 24 stocks
+
+[3/4] Running technical analysis...
+  Analyzing RIOT... no signal
+  Analyzing AMD... no signal
+  Analyzing NVDA... no signal
+  Analyzing MSFT... no signal
+  Analyzing SOFI... no signal
+  Analyzing COIN... no signal
+  Analyzing TSLA... no signal
+  Analyzing NFLX... no signal
+  Analyzing PYPL... no signal
+  Analyzing SNAP... no signal
+  Analyzing F... no signal
+  Analyzing BAC... no signal
+  Analyzing AAPL... no signal
+  Analyzing META... no signal
+  Analyzing AMZN... no signal
+  Analyzing GOOGL... no signal
+  Analyzing SPY... no signal
+  Analyzing QQQ... no signal
+  Analyzing PLTR... no signal
+  Analyzing NIO... no signal
+  Analyzing MARA... no signal
+  Analyzing SQ... no data
+  Analyzing UBER... no signal
+  Analyzing ABNB... no signal
+
+[4/4] Sending notifications...
+  Generated 0 signal(s)
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-01.txt
+  [✓] Telegram message sent!
+
+============================================================
+  ✅ Agent complete. 0 signals sent.
+============================================================
+
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-02 12:06:09
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+    Cars.com: 0 matches
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-02 12:06:09
+============================================================
+
+  Scanning BTC-USD... error: 'NoneType' object is not subscriptable
+  Scanning ETH-USD... error: 'NoneType' object is not subscriptable
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-02.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-04 08:02:25
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-04.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-04 08:02:25
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD... no setup
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-04.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-06 12:00:13
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD... no setup
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-06.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+
+============================================================
+  🚗 Car Scanner - 2026-05-06 12:00:11
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com error: HTTPSConnectionPool(host='www.cars.com', port=443): Read timed out. (read timeout=15)
+    Cars.com: 0 matches
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-08 12:00:01
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 418
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-08 12:00:01
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... MIXED (1📈/1📉 from 3 posts via r/cryptocurrency)
+✓ BUY (MOMENTUM SCALP (EMA Cross))
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... error: 'NoneType' object is not subscriptable
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning GC=F... no setup
+  Scanning GLD... no setup
+  Scanning IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-08.txt
+  [✓] Telegram message sent!
+
+  ✅ 2 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  🚗 Car Scanner - 2026-05-08 18:00:00
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 418
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-08 18:00:01
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD... no setup
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD... no setup
+  Scanning GC=F... no setup
+  Scanning GLD... no setup
+  Scanning IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-08.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-08 21:00:01
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing RENDER-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing XRP-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing GC=F... no setup
+  Analyzing GLD... no setup
+  Analyzing IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-08.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-08 21:00:01
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD... no setup
+  Scanning SOL-USD... no setup
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD... no setup
+  Scanning GC=F... no setup
+  Scanning GLD... no setup
+  Scanning IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-08.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-09 21:00:01
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  Analyzing GC=F... no setup
+  Analyzing GLD... no setup
+  Analyzing IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-09.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+$MATIC-USD: possibly delisted; no price data found  (period=5d)
+$PEPE-USD: possibly delisted; no price data found  (period=5d)
+$SUI-USD: possibly delisted; no price data found  (period=5d)
+$APT-USD: possibly delisted; no price data found  (period=5d)
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-09 21:00:01
+============================================================
+
+  Scanning BTC-USD... no setup
+  Scanning ETH-USD... no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning XRP-USD... no setup
+  Scanning DOGE-USD... no setup
+  Scanning ADA-USD... no setup
+  Scanning AVAX-USD... no setup
+  Scanning LINK-USD... no setup
+  Scanning MATIC-USD... no data
+  Scanning DOT-USD... no setup
+  Scanning PEPE-USD... no data
+  Scanning SHIB-USD... no setup
+  Scanning ARB-USD... no setup
+  Scanning OP-USD... no setup
+  Scanning SUI-USD... no data
+  Scanning APT-USD... no data
+  Scanning NEAR-USD... no setup
+  Scanning FET-USD... no setup
+  Scanning RENDER-USD... no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning GC=F... no setup
+  Scanning GLD... no setup
+  Scanning IAU... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-09.txt
+  [✓] Telegram message sent!
+
+  ✅ 2 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-10 00:00:01
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 418
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-10 06:00:01
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 418
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!

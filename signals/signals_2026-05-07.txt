@@ -1,0 +1,86 @@
+
+═══════════════════════════════════════════════════════
+  📊 DAY TRADING SIGNALS - 2026-05-07 22:52
+═══════════════════════════════════════════════════════
+
+
+──────────────────────────────────────────────────
+🟢 BUY Signal #1: ABNB
+   Strategy: EMA PULLBACK (Trend)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Buy/Long at market open
+  Entry:        $140.46
+  Stop Loss:    $138.37 (risk: $2.09)
+  Target:       $144.63 (reward: $4.17)
+  Risk/Reward:  1:2.0
+  RSI:          57.6
+  ATR:          $4.17
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $138.37 IMMEDIATELY
+    3. Take full profit at $144.63
+    4. If target not hit by 10:50 AM, close at market
+    5. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Uptrend intact (EMA 9>20>50)
+    • Pulled back to EMA9 and bounced
+    • RSI healthy at 58
+
+  📰 News: No recent news
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #2: SNAP
+   Strategy: MACD CROSSOVER
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $5.98
+  Stop Loss:    $6.2 (risk: $0.22)
+  Target:       $5.66 (reward: $0.32)
+  Risk/Reward:  1:1.45
+  RSI:          58.2
+  ATR:          $0.32
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $6.2 IMMEDIATELY
+    3. Take full profit at $5.66
+    4. If target not hit by 10:50 AM, close at market
+    5. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Fresh MACD bearish crossover
+    • Volume 1.5x avg confirms
+    • RSI at 58 — room to fall
+
+  📰 News: 19 hidden iPhone features that are actually useful
+
+
+══════════════════════════════════════════════════
+  🔥 PRE-MARKET MOVERS
+══════════════════════════════════════════════════
+
+  TSLA   ↑ +3.3%  Vol: 1.1x  $411.79
+  UBER   ↓ -3.1%  Vol: 1.1x  $76.73
+  AMD    ↓ -3.1%  Vol: 0.8x  $408.46
+  COIN   ↓ -2.5%  Vol: 1.0x  $192.96
+  MARA   ↓ -2.5%  Vol: 0.8x  $12.7
+  PLTR   ↑ +2.4%  Vol: 0.8x  $137.05
+  SNAP   ↓ -2.1%  Vol: 1.7x  $5.98
+  SOFI   ↓ -1.8%  Vol: 0.8x  $16.0
+  NVDA   ↑ +1.8%  Vol: 1.2x  $211.5
+  RIOT   ↑ +1.7%  Vol: 0.9x  $24.11
+
+
+══════════════════════════════════════════════════
+⚠️  RISK MANAGEMENT RULES:
+  • Never risk more than 1-2% of capital per trade
+  • Always use stop-loss orders
+  • Exit all positions by 11:00 AM
+  • Max 3 trades per day
+══════════════════════════════════════════════════

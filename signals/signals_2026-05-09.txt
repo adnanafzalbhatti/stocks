@@ -1,0 +1,134 @@
+
+═══════════════════════════════════════════════════════
+  📊 DAY TRADING SIGNALS - 2026-05-09 23:36
+═══════════════════════════════════════════════════════
+
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #1: MU
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $746.81
+  Stop Loss:    $760.56 (risk: $13.75)
+  Target:       $733.06 (reward: $13.75)
+  Risk/Reward:  1:1.0
+  RSI:          83.9
+  ADX:          37.9 (trending)
+  Stoch %K:     99.9
+  BB Width:     64.57%
+  ATR:          $13.75
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $760.56 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $733.06
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 36.5% above EMA20 — overextended
+    • RSI overbought at 84
+    • Scalp target: $733.06 (35% of daily range)
+    • Market trend: bullish
+    • ✅ Strong trend (ADX 38) + volume
+
+  📰 News: Everything to Know About Angelina Jolie's Daughters — After Zahara, Shiloh and V
+
+──────────────────────────────────────────────────
+🟢 BUY Signal #2: SMCI
+   Strategy: VOLUME BREAKOUT
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Buy/Long at market open
+  Entry:        $35.37
+  Stop Loss:    $34.62 (risk: $0.75)
+  Target:       $36.12 (reward: $0.75)
+  Risk/Reward:  1:1.0
+  RSI:          69.2
+  ADX:          19.1 (choppy)
+  Stoch %K:     97.3
+  BB Width:     36.06%
+  ATR:          $0.75
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $34.62 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $36.12
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Breaking 10-day high ($35.64) on 1.3x volume
+    • RSI 69 — momentum but not exhausted
+    • Market: bullish
+    • ⚠️ ADX low (19) — choppy market, lower confidence
+    • Positive news sentiment (1.0)
+    • 🐦 X traders BULLISH (2 bullish tweets)
+
+  📰 News: Super Micro Computer, Inc. Notice of May 26, 2026 Application Deadline for Class
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #3: AMD
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $455.19
+  Stop Loss:    $463.08 (risk: $7.89)
+  Target:       $447.3 (reward: $7.89)
+  Risk/Reward:  1:1.0
+  RSI:          81.0
+  ADX:          53.2 (trending)
+  Stoch %K:     99.4
+  BB Width:     68.32%
+  ATR:          $7.89
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $463.08 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $447.3
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 35.0% above EMA20 — overextended
+    • RSI overbought at 81
+    • Scalp target: $447.3 (35% of daily range)
+    • Market trend: bullish
+    • ✅ Strong trend (ADX 53) + volume
+    • ⚠️ X traders disagree (BULLISH)
+
+  📰 News: China unveils LineShine supercomputer, aims to surpass US’s El Capitan
+
+
+══════════════════════════════════════════════════
+  🔥 PRE-MARKET MOVERS
+══════════════════════════════════════════════════
+
+  SOUN   ↓ -7.8%  Vol: 1.2x  $8.88
+  RBLX   ↓ -6.4%  Vol: 1.1x  $41.91
+  SMCI   ↑ +5.2%  Vol: 0.7x  $35.37
+  AFRM   ↓ -5.0%  Vol: 1.8x  $64.01
+  LCID   ↑ +4.8%  Vol: 0.7x  $6.34
+  CRWD   ↑ +4.4%  Vol: 1.4x  $527.77
+  MSTR   ↑ +4.3%  Vol: 1.0x  $187.59
+  COIN   ↑ +4.2%  Vol: 1.3x  $201.16
+  TSLA   ↑ +4.0%  Vol: 1.2x  $428.35
+  IONQ   ↑ +3.3%  Vol: 0.6x  $49.24
+
+
+══════════════════════════════════════════════════
+⚠️  RISK MANAGEMENT RULES:
+  • Never risk more than 1-2% of capital per trade
+  • Always use stop-loss orders
+  • Exit all positions by 11:00 AM
+  • Max 3 trades per day
+══════════════════════════════════════════════════

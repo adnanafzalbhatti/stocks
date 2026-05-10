@@ -1,0 +1,10 @@
+{
+  "disabled_strategies": [],
+  "avoid_tickers": [
+    "GLD",
+    "IAU",
+    "OP-USD"
+  ],
+  "target_multiplier": 1.0,
+  "stop_multiplier": 1.0
+}
