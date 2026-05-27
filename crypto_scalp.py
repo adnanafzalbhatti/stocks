@@ -276,6 +276,17 @@ def analyze_scalp(df: pd.DataFrame, ticker: str) -> Optional[dict]:
         signal["atr"] = round(atr, 4)
         signal["score"] = rr
 
+        # ─── LIQUIDATION GUARD ────────────────────────────────────────
+        stop_distance_pct = risk / price * 100
+        max_safe_leverage = round(80 / stop_distance_pct, 1) if stop_distance_pct > 0 else 1
+        signal["max_leverage"] = min(max_safe_leverage, 5.0)
+        signal["risk_pct_per_trade"] = 2.0
+
+        # Trailing stop: move to breakeven after 50% of target hit
+        half_target = price + (reward * 0.5) if signal["signal"] == "BUY" else price - (reward * 0.5)
+        signal["move_stop_to_breakeven_at"] = round(half_target, 4)
+        signal["max_hold_time"] = "1 hour"
+
     return signal
 
 

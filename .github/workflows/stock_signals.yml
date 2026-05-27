@@ -1,0 +1,50 @@
+name: Stock Day Trading Signals
+
+on:
+  schedule:
+    # 9:30 AM US Eastern (13:30 UTC) — Monday to Friday
+    # Note: GitHub cron uses UTC. Adjust if you're in a different timezone.
+    - cron: '30 13 * * 1-5'
+  workflow_dispatch:  # Manual trigger button
+
+jobs:
+  stock-signals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install lxml
+
+      - name: Run Stock Agent
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NEWS_API_KEY: ${{ secrets.NEWS_API_KEY }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SMTP_SERVER: smtp.gmail.com
+          SMTP_PORT: 587
+        run: |
+          python -c "from agent import run_agent; run_agent()"
+
+      - name: Upload signal files
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signals-${{ github.run_number }}
+          path: signals/
+          retention-days: 30

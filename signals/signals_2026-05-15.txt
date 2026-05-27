@@ -1,0 +1,195 @@
+
+═══════════════════════════════════════════════════════
+  📊 DAY TRADING SIGNALS - 2026-05-15 13:07
+═══════════════════════════════════════════════════════
+
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #1: ENPH
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $51.66
+  Stop Loss:    $52.8 (risk: $1.14)
+  Target:       $50.52 (reward: $1.14)
+  Risk/Reward:  1:1.0
+  RSI:          79.0
+  ADX:          22.5 (choppy)
+  Stoch %K:     99.2
+  BB Width:     53.41%
+  ATR:          $1.14
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $52.8 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $50.52
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 34.2% above EMA20 — overextended
+    • RSI overbought at 79
+    • Scalp target: $50.52 (35% of daily range)
+    • Market trend: neutral
+
+  📰 News: No recent news
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #2: MU
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $739.36
+  Stop Loss:    $755.26 (risk: $15.90)
+  Target:       $723.46 (reward: $15.90)
+  Risk/Reward:  1:1.0
+  RSI:          68.8
+  ADX:          41.8 (trending)
+  Stoch %K:     76.0
+  BB Width:     81.05%
+  ATR:          $15.9
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $755.26 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $723.46
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 16.2% above EMA20 — overextended
+    • RSI overbought at 69
+    • Scalp target: $723.46 (35% of daily range)
+    • Market trend: neutral
+
+  📰 News: No recent news
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #3: AMD
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $431.89
+  Stop Loss:    $439.9 (risk: $8.01)
+  Target:       $423.87 (reward: $8.02)
+  Risk/Reward:  1:1.0
+  RSI:          70.0
+  ADX:          54.3 (trending)
+  Stoch %K:     76.6
+  BB Width:     64.73%
+  ATR:          $8.02
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $439.9 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $423.87
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 13.7% above EMA20 — overextended
+    • RSI overbought at 70
+    • Scalp target: $423.87 (35% of daily range)
+    • Market trend: neutral
+
+  📰 News: No recent news
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #4: CRWD
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $589.05
+  Stop Loss:    $596.98 (risk: $7.93)
+  Target:       $581.12 (reward: $7.93)
+  Risk/Reward:  1:1.0
+  RSI:          82.4
+  ADX:          28.4 (trending)
+  Stoch %K:     98.2
+  BB Width:     40.09%
+  ATR:          $7.93
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $596.98 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $581.12
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 17.7% above EMA20 — overextended
+    • RSI overbought at 82
+    • Scalp target: $581.12 (35% of daily range)
+    • Market trend: neutral
+
+  📰 News: No recent news
+
+──────────────────────────────────────────────────
+🔴 SELL Signal #5: AAPL
+   Strategy: FADE (Overextended)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Short/Sell at market open
+  Entry:        $302.33
+  Stop Loss:    $304.5 (risk: $2.17)
+  Target:       $300.16 (reward: $2.17)
+  Risk/Reward:  1:1.0
+  RSI:          77.5
+  ADX:          30.2 (trending)
+  Stoch %K:     98.7
+  BB Width:     16.47%
+  ATR:          $2.17
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $304.5 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $300.16
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 6.5% above EMA20 — overextended
+    • RSI overbought at 78
+    • Scalp target: $300.16 (35% of daily range)
+    • Market trend: neutral
+
+  📰 News: No recent news
+
+
+══════════════════════════════════════════════════
+  🔥 PRE-MARKET MOVERS
+══════════════════════════════════════════════════
+
+  RGTI   ↓ -8.0%  Vol: 0.4x  $17.74
+  ARM    ↓ -7.8%  Vol: 0.6x  $210.8
+  MARA   ↓ -7.5%  Vol: 0.4x  $12.3
+  MSTR   ↓ -6.5%  Vol: 0.7x  $174.85
+  SMCI   ↓ -6.2%  Vol: 0.5x  $30.99
+  ENPH   ↑ +6.1%  Vol: 0.9x  $50.92
+  MU     ↓ -5.4%  Vol: 0.5x  $734.06
+  RIOT   ↓ -5.1%  Vol: 0.4x  $23.36
+  RIVN   ↓ -4.9%  Vol: 0.9x  $13.81
+  PATH   ↑ +4.8%  Vol: 0.5x  $10.14
+
+
+══════════════════════════════════════════════════
+⚠️  RISK MANAGEMENT RULES:
+  • Never risk more than 1-2% of capital per trade
+  • Always use stop-loss orders
+  • Exit all positions by 11:00 AM
+  • Max 3 trades per day
+══════════════════════════════════════════════════

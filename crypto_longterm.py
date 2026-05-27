@@ -198,6 +198,25 @@ def analyze_longterm(df: pd.DataFrame, ticker: str) -> Optional[dict]:
         signal["drawdown"] = round(drawdown, 1)
         signal["score"] = rr
 
+        # ─── LIQUIDATION GUARD (for leveraged positions) ─────────────
+        # Calculate max safe leverage based on stop distance
+        stop_distance_pct = risk / price * 100
+        max_safe_leverage = round(80 / stop_distance_pct, 1) if stop_distance_pct > 0 else 1
+        # Cap at 5x for crypto longs (SOL, etc.)
+        signal["max_leverage"] = min(max_safe_leverage, 5.0)
+        signal["liquidation_warning"] = stop_distance_pct < 10
+
+        # Position sizing: risk max 2% of capital
+        signal["risk_pct_per_trade"] = 2.0
+        signal["position_size_formula"] = f"qty = (capital * 0.02) / ${risk:.4f}"
+
+        # Trailing stop levels
+        signal["trail_breakeven_at"] = round(price + atr * 1.0, 4)  # Move stop to entry after +1 ATR
+        signal["trail_atr_mult"] = 2.0  # Then trail at 2x ATR
+
+        signal["reasons"].append(f"⚠️ Max leverage: {signal['max_leverage']}x (stop {stop_distance_pct:.1f}% away)")
+        signal["reasons"].append(f"📏 Position size: risk 2% → {signal['position_size_formula']}")
+
     return signal
 
 

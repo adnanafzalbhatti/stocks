@@ -191,22 +191,28 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
             ],
         }
     # BUY fade: oversold bounce (buying dips in bull market = with-trend!)
-    elif dist_from_ema < -3 and rsi < 40 and market != 'bearish':
-        scalp_target = round(price + scalp_atr * 1.0, 2)
-        signal = {
-            "ticker": ticker,
-            "signal": "BUY",
-            "strategy": "FADE (Oversold Bounce)",
-            "price": round(price, 2),
-            "stop_loss": round(price - scalp_atr * 1.0, 2),
-            "target": scalp_target,
-            "reasons": [
-                f"Price {abs(dist_from_ema):.1f}% below EMA20 — oversold",
-                f"RSI oversold at {rsi:.0f}",
-                f"Scalp target: ${scalp_target} (35% of daily range)",
-                f"Market trend: {market} — buying dip with trend",
-            ],
-        }
+    # IMPROVED: Add BB confirmation (price at/below lower BB) + Stochastic turning up
+    elif dist_from_ema < -3 and rsi < 40 and market != 'bearish' and bb_pct < 0.15:
+        # Extra confirmation: stochastic turning up from oversold
+        stoch_turning_up = stoch_k > prev_stoch_k and stoch_k < 30
+        if stoch_turning_up or rsi < 30:  # Very oversold OR stoch confirms
+            scalp_target = round(price + scalp_atr * 1.2, 2)  # Wider target (was 1.0)
+            signal = {
+                "ticker": ticker,
+                "signal": "BUY",
+                "strategy": "FADE (Oversold Bounce)",
+                "price": round(price, 2),
+                "stop_loss": round(price - scalp_atr * 0.8, 2),  # Tighter stop (was 1.0)
+                "target": scalp_target,
+                "reasons": [
+                    f"Price {abs(dist_from_ema):.1f}% below EMA20 — oversold",
+                    f"RSI oversold at {rsi:.0f}",
+                    f"Price below lower BB (BB%: {bb_pct:.2f}) — extreme",
+                    f"Stoch turning up: {stoch_k:.0f}",
+                    f"Scalp target: ${scalp_target} (wider R:R)",
+                    f"Market trend: {market} — buying dip with trend",
+                ],
+            }
 
     # ══════════════════════════════════════════════════════════════════
     # STRATEGY 2: GAP & GO (Momentum) — Needs ALL confirmations
@@ -251,40 +257,52 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
     # ══════════════════════════════════════════════════════════════════
     # STRATEGY 3: EMA PULLBACK (Trend Continuation)
     # Strong trend + pullback to EMA9 + bounce with volume
+    # IMPROVED: Requires ADX > 25 to confirm real trend (not chop)
+    #           Requires volume > 1.0x (was 0.7x — too weak)
+    #           Requires DI+/DI- alignment with trade direction
     # ══════════════════════════════════════════════════════════════════
     if signal is None and all(pd.notna(latest.get(k)) for k in ["ema_short", "ema_mid", "ema_long"]):
         in_uptrend = latest["ema_short"] > latest["ema_mid"] > latest["ema_long"]
         in_downtrend = latest["ema_short"] < latest["ema_mid"] < latest["ema_long"]
-        prev_near_ema9 = pd.notna(prev.get("ema_short")) and abs(prev["Close"] - prev["ema_short"]) < daily_atr * 0.5
+        prev_near_ema9 = pd.notna(prev.get("ema_short")) and abs(prev["Close"] - prev["ema_short"]) < daily_atr * 0.3
         bounced_up = price > prev["Close"] and price > latest["ema_short"]
         bounced_down = price < prev["Close"] and price < latest["ema_short"]
 
-        if in_uptrend and prev_near_ema9 and bounced_up and rsi < 65 and rel_vol > 0.7:
+        # NEW: ADX must confirm trending market + DI alignment
+        adx_confirms_trend = adx > ADX_TREND_THRESHOLD
+        di_bullish = di_plus > di_minus
+        di_bearish = di_minus > di_plus
+
+        if in_uptrend and prev_near_ema9 and bounced_up and rsi < 65 and rel_vol > 1.0 and adx_confirms_trend and di_bullish:
             signal = {
                 "ticker": ticker,
                 "signal": "BUY",
                 "strategy": "EMA PULLBACK (Trend)",
                 "price": round(price, 2),
-                "stop_loss": round(price - scalp_atr * 1.0, 2),
-                "target": round(price + scalp_atr * 1.0, 2),
+                "stop_loss": round(price - scalp_atr * 1.2, 2),
+                "target": round(price + scalp_atr * 1.5, 2),
                 "reasons": [
                     "Uptrend intact (EMA 9>20>50)",
                     "Pulled back to EMA9 and bounced",
+                    f"ADX {adx:.0f} confirms trend (DI+ > DI-)",
                     f"RSI healthy at {rsi:.0f}",
+                    f"Volume {rel_vol:.1f}x confirms bounce",
                 ],
             }
-        elif in_downtrend and prev_near_ema9 and bounced_down and rsi > 35 and rel_vol > 0.7:
+        elif in_downtrend and prev_near_ema9 and bounced_down and rsi > 35 and rel_vol > 1.0 and adx_confirms_trend and di_bearish:
             signal = {
                 "ticker": ticker,
                 "signal": "SELL",
                 "strategy": "EMA PULLBACK (Trend)",
                 "price": round(price, 2),
-                "stop_loss": round(price + scalp_atr * 1.0, 2),
-                "target": round(price - scalp_atr * 1.0, 2),
+                "stop_loss": round(price + scalp_atr * 1.2, 2),
+                "target": round(price - scalp_atr * 1.5, 2),
                 "reasons": [
                     "Downtrend intact (EMA 9<20<50)",
                     "Pulled back to EMA9 and rejected",
+                    f"ADX {adx:.0f} confirms trend (DI- > DI+)",
                     f"RSI at {rsi:.0f}",
+                    f"Volume {rel_vol:.1f}x confirms rejection",
                 ],
             }
 
@@ -335,30 +353,32 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
         near_high = price >= high_10d * 0.99
         near_low = price <= low_10d * 1.01
 
-        if near_high and rel_vol > 1.2 and rsi > 50 and rsi < 75 and market != 'bearish':
+        if near_high and rel_vol > 1.5 and rsi > 55 and rsi < 72 and market != 'bearish' and adx > 20:
             signal = {
                 "ticker": ticker,
                 "signal": "BUY",
                 "strategy": "VOLUME BREAKOUT",
                 "price": round(price, 2),
-                "stop_loss": round(price - scalp_atr * 1.0, 2),
-                "target": round(price + scalp_atr * 1.0, 2),
+                "stop_loss": round(price - scalp_atr * 1.2, 2),
+                "target": round(price + scalp_atr * 1.5, 2),
                 "reasons": [
                     f"Breaking 10-day high (${high_10d:.2f}) on {rel_vol:.1f}x volume",
+                    f"ADX {adx:.0f} confirms trend strength",
                     f"RSI {rsi:.0f} — momentum but not exhausted",
                     f"Market: {market}",
                 ],
             }
-        elif near_low and rel_vol > 1.2 and rsi > 25 and rsi < 50 and market != 'bullish':
+        elif near_low and rel_vol > 1.5 and rsi > 28 and rsi < 48 and market != 'bullish' and adx > 20:
             signal = {
                 "ticker": ticker,
                 "signal": "SELL",
                 "strategy": "VOLUME BREAKDOWN",
                 "price": round(price, 2),
-                "stop_loss": round(price + scalp_atr * 1.0, 2),
-                "target": round(price - scalp_atr * 1.0, 2),
+                "stop_loss": round(price + scalp_atr * 1.2, 2),
+                "target": round(price - scalp_atr * 1.5, 2),
                 "reasons": [
                     f"Breaking 10-day low (${low_10d:.2f}) on {rel_vol:.1f}x volume",
+                    f"ADX {adx:.0f} confirms trend strength",
                     f"RSI {rsi:.0f} — weak but not washed out",
                     f"Market: {market}",
                 ],
@@ -370,30 +390,36 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
     # ══════════════════════════════════════════════════════════════════
     if signal is None:
         gap_pct = ((price - prev["Close"]) / prev["Close"]) * 100
-        if gap_pct > 1.5 and rel_vol > 1.0 and rsi > 45 and rsi < 72 and market != 'bearish':
+        # IMPROVED: Higher gap threshold (2.0 from 1.5), require MACD alignment
+        macd_aligns_up = pd.notna(latest.get("macd")) and latest["macd"] > latest["macd_signal"]
+        macd_aligns_down = pd.notna(latest.get("macd")) and latest["macd"] < latest["macd_signal"]
+
+        if gap_pct > 2.0 and rel_vol > 1.3 and rsi > 50 and rsi < 70 and market != 'bearish' and macd_aligns_up:
             signal = {
                 "ticker": ticker,
                 "signal": "BUY",
                 "strategy": "OPENING RANGE (Gap Up)",
                 "price": round(price, 2),
                 "stop_loss": round(price - scalp_atr * 1.0, 2),
-                "target": round(price + scalp_atr * 1.0, 2),
+                "target": round(price + scalp_atr * 1.3, 2),
                 "reasons": [
                     f"Gap up {gap_pct:.1f}% with {rel_vol:.1f}x volume",
+                    f"MACD bullish — momentum confirmed",
                     f"RSI {rsi:.0f} — healthy momentum",
                     "Ride opening range expansion",
                 ],
             }
-        elif gap_pct < -1.5 and rel_vol > 1.0 and rsi > 28 and rsi < 55 and market != 'bullish':
+        elif gap_pct < -2.0 and rel_vol > 1.3 and rsi > 30 and rsi < 50 and market != 'bullish' and macd_aligns_down:
             signal = {
                 "ticker": ticker,
                 "signal": "SELL",
                 "strategy": "OPENING RANGE (Gap Down)",
                 "price": round(price, 2),
                 "stop_loss": round(price + scalp_atr * 1.0, 2),
-                "target": round(price - scalp_atr * 1.0, 2),
+                "target": round(price - scalp_atr * 1.3, 2),
                 "reasons": [
                     f"Gap down {gap_pct:.1f}% with {rel_vol:.1f}x volume",
+                    f"MACD bearish — momentum confirmed",
                     f"RSI {rsi:.0f} — weak momentum",
                     "Ride opening range expansion",
                 ],
@@ -514,5 +540,14 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
         # Trailing stop info for notifications
         signal["trailing_stop"] = True
         signal["trail_atr_mult"] = 1.5  # Trail at 1.5x scalp ATR behind price
+
+        # Position sizing recommendation (risk 2% of capital per trade)
+        risk_per_share = abs(price - signal["stop_loss"])
+        signal["position_size_pct"] = round(2.0 / (risk_per_share / price * 100), 2) if risk_per_share > 0 else 1.0
+        signal["max_position_pct"] = min(signal["position_size_pct"] * 100, 10)  # Cap at 10% of portfolio
+
+        # Time-based exit recommendation
+        signal["max_hold_time"] = "90 min"  # Exit if no move within trading window
+        signal["breakeven_at"] = round(price + (scalp_atr * 0.3) if signal["signal"] == "BUY" else price - (scalp_atr * 0.3), 2)
 
     return signal

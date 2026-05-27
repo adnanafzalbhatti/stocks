@@ -67,8 +67,19 @@ def scan_premarket_movers():
 def get_candidates():
     """
     Get the final list of stock candidates to analyze.
-    Combines watchlist with pre-market movers.
+    Uses dynamic universe scanner (screens entire market) + pre-market movers.
+    Falls back to watchlist if scanner fails.
     """
+    # Try dynamic scanner first (scans 500+ stocks, returns top 40)
+    try:
+        from universe_scanner import get_dynamic_candidates
+        candidates = get_dynamic_candidates(include_watchlist=True)
+        print(f"  [🔬] Dynamic scanner active — analyzing {len(candidates)} stocks")
+        return candidates
+    except Exception as e:
+        print(f"  [!] Dynamic scanner failed ({e}), using watchlist fallback")
+
+    # Fallback: original method
     movers = scan_premarket_movers()
     mover_tickers = [m["ticker"] for m in movers]
 

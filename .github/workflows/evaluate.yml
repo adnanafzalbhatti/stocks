@@ -1,0 +1,40 @@
+name: End-of-Day Evaluation
+
+on:
+  schedule:
+    # 4:30 PM Eastern (20:30 UTC) — after market close, evaluate today's signals
+    - cron: '30 20 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Signal Evaluation
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "from agent import run_evaluation; run_evaluation()"
+
+      - name: Commit updated trade history
+        run: |
+          git config user.name "Trading Bot"
+          git config user.email "bot@trading.local"
+          git add signals/
+          git diff --staged --quiet || git commit -m "📊 EOD evaluation $(date +%Y-%m-%d)"
+          git push || echo "Push failed (non-critical)"

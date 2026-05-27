@@ -566,3 +566,1378 @@ $APT-USD: possibly delisted; no price data found  (period=5d)
 
   No new listings since last scan
   [✓] Telegram sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-10 15:00:01
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-10.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-10 15:00:01
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... BULLISH (4📈/2📉 from 8 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... BEARISH (0📈/2📉 from 2 posts via r/cryptocurrency)
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... MIXED (0📈/1📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... BEARISH (0📈/1📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... MIXED (1📈/1📉 from 3 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BEARISH (0📈/1📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-10.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  📊 Signal Evaluation - 2026-05-11 11:17
+============================================================
+  [i] No pending trades to evaluate
+
+══════════════════════════════════════════════════
+📊 PERFORMANCE REPORT — 2026-05-09 22:40
+══════════════════════════════════════════════════
+
+Overall:
+  Total Trades:  23
+  Win Rate:      60.9%  (14W / 9L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.39%
+  Expectancy:    0.17% per trade
+
+Strategy Breakdown:
+  FADE (Overextended): 85.7% WR (7 trades, avg +1.4%)
+  EMA PULLBACK (Trend): 0.0% WR (3 trades, avg -3.9%)
+  FADE (Oversold Bounce): 72.7% WR (11 trades, avg +0.9%)
+  VOLUME BREAKOUT: 0.0% WR (1 trades, avg -2.1%)
+  OPENING RANGE (Gap Up): 0.0% WR (1 trades, avg -2.2%)
+
+Best Strategy:  FADE (Overextended)
+Worst Strategy: EMA PULLBACK (Trend)
+
+──────────────────────────────────────────────────
+🧠 LEARNINGS & ADJUSTMENTS:
+  • BOOST: 'FADE (Overextended)' has 85.7% win rate! Prioritize these setups.
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+  • BIAS: SELL signals (86%) outperform BUY signals (50%). Market may be in downtrend — favor shorts.
+══════════════════════════════════════════════════
+
+  [✓] Telegram message sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-11 18:00:01
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-11 18:00:02
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (2📈/3📉 from 7 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... BULLISH (1📈/0📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (1📈/0📉 from 3 posts via r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... BULLISH (1📈/0📉 from 1 posts via r/cryptocurrency)
+✓ SELL (MOMENTUM SCALP (EMA Cross))
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 2 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BEARISH (0📈/1📉 from 1 posts via r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-11.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-11 21:00:02
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... ✓ BREAKOUT (20-Day High)
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-11.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-11 21:00:02
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (2📈/3📉 from 7 posts via r/bitcoin, r/cryptocurrency)
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... BULLISH (1📈/0📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (2📈/0📉 from 4 posts via r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... BULLISH (1📈/0📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 2 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BEARISH (0📈/1📉 from 1 posts via r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-11.txt
+  [✓] Telegram message sent!
+
+  ✅ 2 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-12 06:01:43
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com error: HTTPSConnectionPool(host='www.cars.com', port=443): Read timed out. (read timeout=15)
+    Cars.com: 0 matches
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-12 09:02:56
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-12.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-12 09:02:56
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: bullish (SPY 5d: +2.1%, EMA9>EMA20)
+no setup
+  Analyzing MSFT... no setup
+  Analyzing NVDA... ✓ BUY (OPENING RANGE (Gap Up))
+  Analyzing TSLA... ✓ BUY (VOLUME BREAKOUT)
+  Analyzing AMD... ✓ SELL (FADE (Overextended))
+  Analyzing META... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... ✓ SELL (STOCHASTIC REVERSAL)
+  Analyzing NFLX... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PLTR... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing COIN... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing SOFI... ✓ BUY (STOCHASTIC REVERSAL)
+  Analyzing UBER... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... no setup
+  Analyzing QQQ... no setup
+  Analyzing V... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing JPM... no setup
+  Analyzing COST... ✓ SELL (MACD CROSSOVER)
+  Analyzing LLY... no setup
+  Analyzing AVGO... no setup
+  Analyzing CRM... ✓ SELL (EMA PULLBACK (Trend))
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-12.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-12 09:02:56
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (1📈/3📉 from 8 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... BULLISH (2📈/0📉 from 2 posts via r/cryptocurrency)
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (2📈/0📉 from 3 posts via r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... BULLISH (1📈/0📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BEARISH (0📈/1📉 from 1 posts via r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-12.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-13 09:03:29
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-13.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-13 09:03:29
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: neutral (SPY 5d: +0.6%, EMA9>EMA20)
+✓ SELL (FADE (Overextended))
+  Analyzing MSFT... no setup
+  Analyzing NVDA... ✓ SELL (FADE (Overextended))
+  Analyzing TSLA... ✓ SELL (FADE (Overextended))
+  Analyzing AMD... ✓ SELL (FADE (Overextended))
+  Analyzing META... no setup
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... ✓ SELL (FADE (Overextended))
+  Analyzing NFLX... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PLTR... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing COIN... no setup
+  Analyzing SOFI... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing UBER... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... ✓ SELL (STOCHASTIC REVERSAL)
+  Analyzing QQQ... ✓ SELL (FADE (Overextended))
+  Analyzing V... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing JPM... ✓ BUY (OPENING RANGE (Gap Up))
+  Analyzing COST... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing LLY... no setup
+  Analyzing AVGO... no setup
+  Analyzing CRM... ✓ SELL (MACD CROSSOVER)
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-13.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-13 09:03:29
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (1📈/2📉 from 11 posts via r/cryptocurrency, r/bitcoin)
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... BULLISH (1📈/0📉 from 2 posts via r/cryptocurrency)
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... MIXED (1📈/0📉 from 1 posts via r/cryptocurrency)
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... BULLISH (19📈/1📉 from 20 posts via stocktwits)
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BEARISH (0📈/1📉 from 2 posts via r/cryptocurrency)
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BULLISH (1📈/0📉 from 3 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+✓ BUY (RSI BOUNCE (Mean Reversion))
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-13.txt
+  [✓] Telegram message sent!
+
+  ✅ 3 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-14 09:03:34
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-14.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-14 09:03:34
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: bullish (SPY 5d: +1.5%, EMA9>EMA20)
+no setup
+  Analyzing MSFT... no setup
+  Analyzing NVDA... no setup
+  Analyzing TSLA... ✓ BUY (OPENING RANGE (Gap Up))
+  Analyzing AMD... no setup
+  Analyzing META... no setup
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... no setup
+  Analyzing NFLX... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PLTR... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing COIN... no setup
+  Analyzing SOFI... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing UBER... ✓ SELL (MACD CROSSOVER)
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... no setup
+  Analyzing QQQ... no setup
+  Analyzing V... no setup
+  Analyzing JPM... no setup
+  Analyzing COST... no setup
+  Analyzing LLY... no setup
+  Analyzing AVGO... no setup
+  Analyzing CRM... ✓ BUY (FADE (Oversold Bounce))
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-14.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-14 09:03:34
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (5📈/5📉 from 14 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+✓ SELL (RSI BOUNCE (Mean Reversion))
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (1📈/0📉 from 2 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BEARISH (0📈/1📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-14.txt
+  [!] Telegram failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
+
+  ✅ 3 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-15 09:03:13
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-15.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-15 09:03:13
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: bullish (SPY 5d: +1.4%, EMA9>EMA20)
+no setup
+  Analyzing MSFT... no setup
+  Analyzing NVDA... no setup
+  Analyzing TSLA... no setup
+  Analyzing AMD... no setup
+  Analyzing META... no setup
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... no setup
+  Analyzing NFLX... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PLTR... no setup
+  Analyzing COIN... ✓ BUY (GAP & GO (Momentum))
+  Analyzing SOFI... ✓ BUY (STOCHASTIC REVERSAL)
+  Analyzing UBER... no setup
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... no setup
+  Analyzing QQQ... no setup
+  Analyzing V... no setup
+  Analyzing JPM... no setup
+  Analyzing COST... no setup
+  Analyzing LLY... no setup
+  Analyzing AVGO... ✓ BUY (OPENING RANGE (Gap Up))
+  Analyzing CRM... ✓ BUY (FADE (Oversold Bounce))
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-15.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-15 09:03:13
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (3📈/2📉 from 13 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... MIXED (1📈/0📉 from 2 posts via r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 2 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BULLISH (1📈/0📉 from 1 posts via r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-15.txt
+  [!] Telegram failed: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-15 12:06:27
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com error: HTTPSConnectionPool(host='www.cars.com', port=443): Read timed out. (read timeout=15)
+    Cars.com: 0 matches
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-15 12:06:28
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (3📈/3📉 from 11 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... no data from any source
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD... error: 'NoneType' object is not subscriptable
+  Scanning AVAX-USD... error: 'NoneType' object is not subscriptable
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... MIXED (1📈/0📉 from 3 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+✓ BUY (MOMENTUM SCALP (EMA Cross))
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BULLISH (1📈/0📉 from 1 posts via r/bitcoin)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-15.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 scalp signal(s) sent.
+
+============================================================
+  🤖 Day Trading Agent - 2026-05-15 12:06:28
+============================================================
+
+[1/4] Scanning pre-market movers...
+  [!] Error scanning UBER: 'NoneType' object is not subscriptable
+  [!] Error scanning ABNB: 'NoneType' object is not subscriptable
+  Found 35 stocks with significant gaps
+    RGTI: -8.0% gap, 0.4x volume
+    ARM: -7.8% gap, 0.6x volume
+    MARA: -7.5% gap, 0.4x volume
+    MSTR: -6.5% gap, 0.7x volume
+    SMCI: -6.2% gap, 0.5x volume
+
+[2/4] Building candidate list...
+  [!] Error scanning META: 'NoneType' object is not subscriptable
+  [!] Error scanning AMZN: 'NoneType' object is not subscriptable
+  Analyzing 42 stocks
+
+[3/4] Running technical analysis...
+  Analyzing ENPH...   [🌍] Market trend: neutral (SPY 5d: +0.3%, EMA9>EMA20)
+  [🐦] Social sentiment for ENPH... no data from any source
+✓ SELL (score: 1.0)
+  Analyzing MARA... no signal
+  Analyzing RGTI... no signal
+  Analyzing ARM... no signal
+  Analyzing MSTR... no signal
+  Analyzing SMCI... no signal
+  Analyzing PATH... no signal
+  Analyzing RIOT... no signal
+  Analyzing MU...   [🐦] Social sentiment for MU... MIXED (1📈/2📉 from 6 posts via r/wallstreetbets, r/stocks)
+✓ SELL (score: 1.0)
+  Analyzing TSLA... no signal
+  Analyzing AMD...   [🐦] Social sentiment for AMD... MIXED (4📈/1📉 from 7 posts via r/wallstreetbets, r/stocks)
+✓ SELL (score: 1.0)
+  Analyzing HOOD... no signal
+  Analyzing RIVN...   [🐦] Social sentiment for RIVN... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing MSFT...   [🐦] Social sentiment for MSFT... BULLISH (1📈/0📉 from 2 posts via r/wallstreetbets)
+✓ BUY (score: 1.5)
+  Analyzing DNA... no signal
+  Analyzing SHOP...   [🐦] Social sentiment for SHOP... BEARISH (0📈/1📉 from 1 posts via r/stocks)
+✓ BUY (score: 0.5)
+  Analyzing NVDA...   [🐦] Social sentiment for NVDA... BULLISH (4📈/0📉 from 8 posts via r/wallstreetbets, r/stocks)
+✓ SELL (score: 0.5)
+  Analyzing LCID...   [🐦] Social sentiment for LCID... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing JOBY... no signal
+  Analyzing SNAP... no signal
+  Analyzing RBLX...   [🐦] Social sentiment for RBLX... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing NIO... no signal
+  Analyzing SOFI... no signal
+  Analyzing ROKU... no signal
+  Analyzing CRWD...   [🐦] Social sentiment for CRWD... found 1 posts but none with clear sentiment
+✓ SELL (score: 1.0)
+  Analyzing AAPL...   [🐦] Social sentiment for AAPL... found 2 posts but none with clear sentiment
+✓ SELL (score: 1.0)
+  Analyzing QQQ...   [🐦] Social sentiment for QQQ... MIXED (1📈/0📉 from 2 posts via r/wallstreetbets, r/stocks)
+✓ SELL (score: 1.0)
+  Analyzing AFRM... no signal
+  Analyzing GOOGL...   [🐦] Social sentiment for GOOGL... MIXED (2📈/3📉 from 10 posts via r/wallstreetbets, r/stocks)
+✓ SELL (score: 1.0)
+  Analyzing SOUN... no signal
+  Analyzing SPY... no signal
+  Analyzing UBER... no signal
+  Analyzing PLTR... no signal
+  Analyzing META... no signal
+  Analyzing AMZN... no signal
+  Analyzing NFLX...   [🐦] Social sentiment for NFLX... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing BAC...   [🐦] Social sentiment for BAC... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing COIN... no signal
+  Analyzing ABNB... no signal
+  Analyzing PYPL...   [🐦] Social sentiment for PYPL... no data from any source
+✓ BUY (score: 1.0)
+  Analyzing DKNG... no signal
+  Analyzing IONQ... no signal
+  [🧠] Skipping disabled strategies: ['STOCHASTIC REVERSAL', 'MACD CROSSOVER', 'OPENING RANGE (Gap Up)', 'GAP & GO (Momentum)', 'OPENING RANGE (Gap Down)', 'EMA PULLBACK (Trend)']
+  [🧠] Avoiding underperforming tickers: ['JOBY', 'RIVN', 'RGTI', 'LCID', 'SNAP']
+  [🧠] Favoring SELL signals (based on recent performance)
+
+[4/4] Sending notifications...
+  Generated 5 signal(s)
+  [📝] Recorded 5 signals for tracking
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-15.txt
+  [✓] Telegram message sent!
+
+══════════════════════════════════════════════════
+📊 PERFORMANCE REPORT — 2026-05-09 22:40
+══════════════════════════════════════════════════
+
+Overall:
+  Total Trades:  23
+  Win Rate:      60.9%  (14W / 9L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.39%
+  Expectancy:    0.17% per trade
+
+Strategy Breakdown:
+  FADE (Overextended): 85.7% WR (7 trades, avg +1.4%)
+  EMA PULLBACK (Trend): 0.0% WR (3 trades, avg -3.9%)
+  FADE (Oversold Bounce): 72.7% WR (11 trades, avg +0.9%)
+  VOLUME BREAKOUT: 0.0% WR (1 trades, avg -2.1%)
+  OPENING RANGE (Gap Up): 0.0% WR (1 trades, avg -2.2%)
+
+Best Strategy:  FADE (Overextended)
+Worst Strategy: EMA PULLBACK (Trend)
+
+──────────────────────────────────────────────────
+🧠 LEARNINGS & ADJUSTMENTS:
+  • BOOST: 'FADE (Overextended)' has 85.7% win rate! Prioritize these setups.
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+  • BIAS: SELL signals (86%) outperform BUY signals (50%). Market may be in downtrend — favor shorts.
+══════════════════════════════════════════════════
+
+
+============================================================
+  ✅ Agent complete. 5 signals sent.
+============================================================
+
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-16 06:01:02
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-16 15:08:59
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... no setup
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-16.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-16 15:08:59
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (1📈/1📉 from 9 posts via r/cryptocurrency, r/bitcoin)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... MIXED (1📈/0📉 from 4 posts via r/cryptocurrency)
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... found 2 posts but none with clear sentiment
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... MIXED (1📈/0📉 from 2 posts via r/cryptocurrency)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-16.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-18 09:03:22
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-18.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-18 09:03:22
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: neutral (SPY 5d: -0.0%, EMA9>EMA20)
+✓ SELL (FADE (Overextended))
+  Analyzing MSFT... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing NVDA... ✓ SELL (STOCHASTIC REVERSAL)
+  Analyzing TSLA... no setup
+  Analyzing AMD... ✓ SELL (FADE (Overextended))
+  Analyzing META... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... ✓ SELL (FADE (Overextended))
+  Analyzing NFLX... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PLTR... no setup
+  Analyzing COIN... ✓ SELL (OPENING RANGE (Gap Down))
+  Analyzing SOFI... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing UBER... no setup
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... ✓ SELL (STOCHASTIC REVERSAL)
+  Analyzing QQQ... ✓ SELL (FADE (Overextended))
+  Analyzing V... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing JPM... no setup
+  Analyzing COST... ✓ SELL (FADE (Overextended))
+  Analyzing LLY... no setup
+  Analyzing AVGO... no setup
+  Analyzing CRM... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-18.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-18 09:03:22
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (3📈/2📉 from 9 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... no data from any source
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... no data from any source
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BEARISH (0📈/1📉 from 4 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... MIXED (1📈/0📉 from 5 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-18.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-20 09:03:18
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... no setup
+  Analyzing DOT-USD... no setup
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing FET-USD... no setup
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... no setup
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-20.txt
+  [✓] Telegram message sent!
+
+  ✅ 2 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-20 09:03:18
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: neutral (SPY 5d: -1.2%, EMA9>EMA20)
+✓ SELL (FADE (Overextended))
+  Analyzing MSFT... no setup
+  Analyzing NVDA... no setup
+  Analyzing TSLA... no setup
+  Analyzing AMD... ✓ SELL (MACD CROSSOVER)
+  Analyzing META... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing AMZN... no setup
+  Analyzing GOOGL... no setup
+  Analyzing NFLX... ✓ BUY (MACD CROSSOVER)
+  Analyzing PLTR... no setup
+  Analyzing COIN... no setup
+  Analyzing SOFI... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing UBER... no setup
+  Analyzing ABNB... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... no setup
+  Analyzing QQQ... ✓ SELL (MACD CROSSOVER)
+  Analyzing V... no setup
+  Analyzing JPM... ✓ SELL (OPENING RANGE (Gap Down))
+  Analyzing COST... ✓ SELL (FADE (Overextended))
+  Analyzing LLY... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing AVGO... ✓ SELL (OPENING RANGE (Gap Down))
+  Analyzing CRM... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-20.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-20 09:03:18
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... BULLISH (6📈/0📉 from 10 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... no data from any source
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (1📈/0📉 from 3 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 1 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... BULLISH (1📈/0📉 from 2 posts via r/bitcoin, r/cryptocurrency)
+✓ BUY (MOMENTUM SCALP (EMA Cross))
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-20.txt
+  [✓] Telegram message sent!
+
+  ✅ 1 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+$APT-USD: possibly delisted; no price data found  (period=6mo)
+$UNI-USD: possibly delisted; no price data found  (period=6mo)
+
+============================================================
+  🌱 Crypto Long-Term Agent - 2026-05-22 09:03:37
+============================================================
+
+  Analyzing BTC-USD... no setup
+  Analyzing ETH-USD... no setup
+  Analyzing SOL-USD... ✓ ACCUMULATION (Smart Money)
+  Analyzing LINK-USD... no setup
+  Analyzing AVAX-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing DOT-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing ADA-USD... no setup
+  Analyzing NEAR-USD... no setup
+  Analyzing RENDER-USD... no setup
+  Analyzing FET-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing INJ-USD... no setup
+  Analyzing APT-USD... insufficient data
+  Analyzing AAVE-USD... no setup
+  Analyzing UNI-USD... insufficient data
+  Analyzing MKR-USD... no setup
+  Analyzing XRP-USD... no setup
+  Analyzing ATOM-USD... no setup
+  Analyzing OP-USD... ✓ TREND RECLAIM (EMA50 Breakout)
+  Analyzing ARB-USD... no setup
+  Analyzing TIA-USD... no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-22.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term signal(s) sent.
+
+============================================================
+  🌱 Stock Long-Term Agent - 2026-05-22 09:03:37
+============================================================
+
+  Analyzing AAPL...   [🌍] Market trend: neutral (SPY 5d: +0.5%, EMA9>EMA20)
+✓ SELL (FADE (Overextended))
+  Analyzing MSFT... no setup
+  Analyzing NVDA... ✓ SELL (MACD CROSSOVER)
+  Analyzing TSLA... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing AMD... ✓ SELL (FADE (Overextended))
+  Analyzing META... no setup
+  Analyzing AMZN... ✓ BUY (EMA PULLBACK (Trend))
+  Analyzing GOOGL... no setup
+  Analyzing NFLX... no setup
+  Analyzing PLTR... no setup
+  Analyzing COIN... no setup
+  Analyzing SOFI... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing UBER... ✓ SELL (EMA PULLBACK (Trend))
+  Analyzing ABNB... no setup
+  Analyzing PYPL... ✓ BUY (FADE (Oversold Bounce))
+  Analyzing SPY... no setup
+  Analyzing QQQ... ✓ SELL (FADE (Overextended))
+  Analyzing V... no setup
+  Analyzing JPM... no setup
+  Analyzing COST... no setup
+  Analyzing LLY... ✓ SELL (FADE (Overextended))
+  Analyzing AVGO... no setup
+  Analyzing CRM... ✓ SELL (EMA PULLBACK (Trend))
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-22.txt
+  [✓] Telegram message sent!
+
+  ✅ 5 long-term stock signal(s) sent.
+
+============================================================
+  ⚡ Crypto Scalp Agent - 2026-05-22 09:03:37
+============================================================
+
+  Scanning BTC-USD...   [🐦] Social sentiment for BTC-USD... MIXED (8📈/2📉 from 14 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning ETH-USD...   [🐦] Social sentiment for ETH-USD... no data from any source
+no setup
+  Scanning SOL-USD...   [🐦] Social sentiment for SOL-USD... BEARISH (0📈/1📉 from 1 posts via r/cryptocurrency)
+no setup
+  Scanning XRP-USD...   [🐦] Social sentiment for XRP-USD... no data from any source
+no setup
+  Scanning DOGE-USD...   [🐦] Social sentiment for DOGE-USD... no data from any source
+no setup
+  Scanning ADA-USD...   [🐦] Social sentiment for ADA-USD... no data from any source
+no setup
+  Scanning AVAX-USD...   [🐦] Social sentiment for AVAX-USD... no data from any source
+no setup
+  Scanning LINK-USD...   [🐦] Social sentiment for LINK-USD... BULLISH (1📈/0📉 from 3 posts via r/bitcoin, r/cryptocurrency)
+no setup
+  Scanning DOT-USD...   [🐦] Social sentiment for DOT-USD... no data from any source
+no setup
+  Scanning SHIB-USD...   [🐦] Social sentiment for SHIB-USD... no data from any source
+no setup
+  Scanning ARB-USD...   [🐦] Social sentiment for ARB-USD... no data from any source
+no setup
+  Scanning OP-USD...   [🐦] Social sentiment for OP-USD... found 2 posts but none with clear sentiment
+no setup
+  Scanning NEAR-USD...   [🐦] Social sentiment for NEAR-USD... no data from any source
+no setup
+  Scanning FET-USD...   [🐦] Social sentiment for FET-USD... no data from any source
+no setup
+  Scanning RENDER-USD...   [🐦] Social sentiment for RENDER-USD... no data from any source
+no setup
+  Scanning INJ-USD...   [🐦] Social sentiment for INJ-USD... no data from any source
+no setup
+  [✓] Signals saved to /Users/adnanafzal/stocks/signals/signals_2026-05-22.txt
+  [✓] Telegram message sent!
+
+  ✅ 0 scalp signal(s) sent.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  🚗 Car Scanner - 2026-05-25 06:01:18
+  Looking: Highlander Hybrid XLE+ | <100k mi | <$21k
+  Area: 150mi from 07452
+============================================================
+
+  [1/5] Scanning platforms...
+
+    Autotrader: https://www.autotrader.com/cars-for-sale/all-cars/toyota/highlander-hybrid/ramse...
+    Autotrader: 0 matches
+    CarGurus: fetching...
+    CarGurus: HTTP 403
+    Cars.com: fetching...
+    Cars.com: HTTP 403
+    Craigslist: fetching...
+    Craigslist: 0 matches
+
+  Total found: 0 | New: 0
+
+  No new listings since last scan
+  [✓] Telegram sent!

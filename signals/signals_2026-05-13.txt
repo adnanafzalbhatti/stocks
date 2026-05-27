@@ -1,0 +1,56 @@
+
+⚡ CRYPTO SCALP SIGNALS - 2026-05-13 09:03
+════════════════════════════════════════
+⏰ Timeframe: 15min-1hr (close quickly!)
+
+🟢 BUY ETH-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $2286.4199
+   Stop:      $2279.1364
+   Target:    $2309.181
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI oversold at 33 | StochRSI turning up from 0.02 → 0.07 | Mean reversion expected | 🐦 X: BULLISH
+
+🟢 BUY XRP-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $1.4374
+   Stop:      $1.4327
+   Target:    $1.4521
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI oversold at 31 | StochRSI turning up from 0.03 → 0.10 | Mean reversion expected
+
+🟢 BUY LINK-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $10.356
+   Stop:      $10.2992
+   Target:    $10.5335
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI oversold at 28 | StochRSI turning up from 0.01 → 0.06 | Mean reversion expected
+
+════════════════════════════════════════
+⚠️ SCALP RISK RULES:
+• Max 2% of portfolio per scalp
+• Use 3-5x leverage MAX (or no leverage)
+• If 2 scalps fail in a row, STOP for 2 hours
+• Never average down on a scalp

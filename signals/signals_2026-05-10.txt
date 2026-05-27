@@ -1,6 +1,26 @@
 
-⚡ CRYPTO SCALP SIGNALS - 2026-05-10 10:56
+⚡ CRYPTO SCALP SIGNALS - 2026-05-10 15:00
 ════════════════════════════════════════
 ⏰ Timeframe: 15min-1hr (close quickly!)
 
-No scalp setups right now. Patience pays.
+🔴 SELL RENDER-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $2.071
+   Stop:      $2.0774
+   Target:    $2.051
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI overbought at 74 | StochRSI turning down from 0.97 → 0.86 | Mean reversion expected
+
+════════════════════════════════════════
+⚠️ SCALP RISK RULES:
+• Max 2% of portfolio per scalp
+• Use 3-5x leverage MAX (or no leverage)
+• If 2 scalps fail in a row, STOP for 2 hours
+• Never average down on a scalp

@@ -1,0 +1,33 @@
+name: Crypto Long-Term Signals
+
+on:
+  schedule:
+    # Once daily at 8:00 AM UTC (4 AM Eastern) — before markets open
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+jobs:
+  crypto-longterm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Crypto Long-Term Agent
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+        run: |
+          python -c "from crypto_longterm import run_longterm_agent; run_longterm_agent()"

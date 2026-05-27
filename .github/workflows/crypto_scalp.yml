@@ -1,0 +1,34 @@
+name: Crypto Scalp Signals
+
+on:
+  schedule:
+    # Every 15 minutes, 24/7 (crypto never sleeps)
+    # GitHub Actions minimum interval is 5 min, but realistically runs ~every 15-20 min
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  crypto-scalp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Crypto Scalp Agent
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+        run: |
+          python -c "from crypto_scalp import run_scalp_agent; run_scalp_agent()"

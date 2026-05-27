@@ -1,0 +1,41 @@
+
+⚡ CRYPTO SCALP SIGNALS - 2026-05-11 21:00
+════════════════════════════════════════
+⏰ Timeframe: 15min-1hr (close quickly!)
+
+🟢 BUY BTC-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $81528.2031
+   Stop:      $81400.9837
+   Target:    $81925.7637
+   R:R        1:3.12
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI oversold at 31 | StochRSI turning up from 0.00 → 0.04 | Mean reversion expected
+
+🟢 BUY RENDER-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $1.946
+   Stop:      $1.94
+   Target:    $1.9647
+   R:R        1:3.12
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI oversold at 29 | StochRSI turning up from 0.16 → 0.19 | Mean reversion expected
+
+════════════════════════════════════════
+⚠️ SCALP RISK RULES:
+• Max 2% of portfolio per scalp
+• Use 3-5x leverage MAX (or no leverage)
+• If 2 scalps fail in a row, STOP for 2 hours
+• Never average down on a scalp
