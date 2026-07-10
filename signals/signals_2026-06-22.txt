@@ -1,0 +1,56 @@
+
+⚡ CRYPTO SCALP SIGNALS - 2026-06-22 09:03
+════════════════════════════════════════
+⏰ Timeframe: 15min-1hr (close quickly!)
+
+🔴 SELL BTC-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $65035.4609
+   Stop:      $65201.4695
+   Target:    $64516.6841
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI overbought at 85 | StochRSI turning down from 1.00 → 0.97 | Mean reversion expected
+
+🔴 SELL SOL-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $74.33
+   Stop:      $74.5589
+   Target:    $73.6146
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI overbought at 73 | StochRSI turning down from 0.99 → 0.99 | Mean reversion expected
+
+🔴 SELL LINK-USD
+   Strategy: RSI BOUNCE (Mean Reversion)
+   Entry:     $8.099
+   Stop:      $8.1231
+   Target:    $8.0236
+   R:R        1:3.13
+
+   📋 SCALP RULES:
+   • Enter NOW, set stop immediately
+   • Take profit at target — don't get greedy
+   • Max hold time: 1 hour
+   • If no move in 15 min, consider exiting
+
+   Why: RSI overbought at 74 | StochRSI turning down from 0.87 → 0.79 | Mean reversion expected
+
+════════════════════════════════════════
+⚠️ SCALP RISK RULES:
+• Max 2% of portfolio per scalp
+• Use 3-5x leverage MAX (or no leverage)
+• If 2 scalps fail in a row, STOP for 2 hours
+• Never average down on a scalp

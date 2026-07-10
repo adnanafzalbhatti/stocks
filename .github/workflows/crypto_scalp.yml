@@ -2,9 +2,13 @@ name: Crypto Scalp Signals
 
 on:
   schedule:
-    # Every 15 minutes, 24/7 (crypto never sleeps)
-    # GitHub Actions minimum interval is 5 min, but realistically runs ~every 15-20 min
-    - cron: '*/15 * * * *'
+    # Run 3x per day at key crypto hours (GH Actions free tier has limited minutes)
+    # Midnight UTC (Asian session), 9 AM UTC (EU open), 2 PM UTC (US open)
+    - cron: '0 0 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 14 * * *'
+    - cron: '0 18 * * *'
+    - cron: '0 21 * * *'
   workflow_dispatch:
 
 jobs:

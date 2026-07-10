@@ -9,6 +9,42 @@
       "cumulative_wr": 60.9,
       "total_trades": 23,
       "changes_made": 3
+    },
+    {
+      "date": "2026-05-27",
+      "day": 15,
+      "today_trades": 4,
+      "today_wr": 0.0,
+      "cumulative_wr": 51.9,
+      "total_trades": 27,
+      "changes_made": 1
+    },
+    {
+      "date": "2026-05-28",
+      "day": 15,
+      "today_trades": 0,
+      "today_wr": 0,
+      "cumulative_wr": 51.9,
+      "total_trades": 27,
+      "changes_made": 1
+    },
+    {
+      "date": "2026-05-29",
+      "day": 15,
+      "today_trades": 0,
+      "today_wr": 0,
+      "cumulative_wr": 51.9,
+      "total_trades": 27,
+      "changes_made": 1
+    },
+    {
+      "date": "2026-06-09",
+      "day": 15,
+      "today_trades": 0,
+      "today_wr": 0,
+      "cumulative_wr": 51.9,
+      "total_trades": 27,
+      "changes_made": 1
     }
   ],
   "parameter_history": [
@@ -40,12 +76,132 @@
         "\ud83d\udcc8 Widened targets to 1.1x ATR (hit rate: 100%)",
         "\ud83d\udcca Favoring SELL signals (86% vs 50%)"
       ]
+    },
+    {
+      "date": "2026-05-27",
+      "day": 15,
+      "win_rate": 51.9,
+      "adjustments": {
+        "scalp_atr_multiplier": 0.35,
+        "stop_multiplier": 1.0,
+        "target_multiplier": 1.2,
+        "min_score": 2,
+        "disabled_strategies": [
+          "EMA PULLBACK (Trend)",
+          "GAP & GO (Momentum)",
+          "MACD CROSSOVER",
+          "STOCHASTIC REVERSAL",
+          "OPENING RANGE (Gap Up)",
+          "OPENING RANGE (Gap Down)"
+        ],
+        "avoid_tickers": [
+          "RGTI",
+          "JOBY",
+          "RIVN",
+          "LCID",
+          "SNAP"
+        ],
+        "favor_direction": null
+      },
+      "changes": [
+        "\ud83d\udcc8 Widened targets to 1.2x ATR (hit rate: 100%)"
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "day": 15,
+      "win_rate": 51.9,
+      "adjustments": {
+        "scalp_atr_multiplier": 0.35,
+        "stop_multiplier": 1.0,
+        "target_multiplier": 1.3,
+        "min_score": 2,
+        "disabled_strategies": [
+          "EMA PULLBACK (Trend)",
+          "GAP & GO (Momentum)",
+          "MACD CROSSOVER",
+          "STOCHASTIC REVERSAL",
+          "OPENING RANGE (Gap Up)",
+          "OPENING RANGE (Gap Down)"
+        ],
+        "avoid_tickers": [
+          "RGTI",
+          "JOBY",
+          "RIVN",
+          "LCID",
+          "SNAP"
+        ],
+        "favor_direction": null
+      },
+      "changes": [
+        "\ud83d\udcc8 Widened targets to 1.3x ATR (hit rate: 100%)"
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "day": 15,
+      "win_rate": 51.9,
+      "adjustments": {
+        "scalp_atr_multiplier": 0.35,
+        "stop_multiplier": 1.0,
+        "target_multiplier": 1.4,
+        "min_score": 2,
+        "disabled_strategies": [
+          "EMA PULLBACK (Trend)",
+          "GAP & GO (Momentum)",
+          "MACD CROSSOVER",
+          "STOCHASTIC REVERSAL",
+          "OPENING RANGE (Gap Up)",
+          "OPENING RANGE (Gap Down)"
+        ],
+        "avoid_tickers": [
+          "RGTI",
+          "JOBY",
+          "RIVN",
+          "LCID",
+          "SNAP"
+        ],
+        "favor_direction": null
+      },
+      "changes": [
+        "\ud83d\udcc8 Widened targets to 1.4x ATR (hit rate: 100%)"
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "day": 15,
+      "win_rate": 51.9,
+      "adjustments": {
+        "scalp_atr_multiplier": 0.35,
+        "stop_multiplier": 1.0,
+        "target_multiplier": 1.5,
+        "min_score": 2,
+        "disabled_strategies": [
+          "EMA PULLBACK (Trend)",
+          "GAP & GO (Momentum)",
+          "MACD CROSSOVER",
+          "STOCHASTIC REVERSAL",
+          "OPENING RANGE (Gap Up)",
+          "OPENING RANGE (Gap Down)"
+        ],
+        "avoid_tickers": [
+          "RGTI",
+          "JOBY",
+          "RIVN",
+          "LCID",
+          "SNAP"
+        ],
+        "favor_direction": null
+      },
+      "changes": [
+        "\ud83d\udcc8 Widened targets to 1.5x ATR (hit rate: 100%)"
+      ]
     }
   ],
   "current_adjustments": {
     "scalp_atr_multiplier": 0.35,
     "stop_multiplier": 1.0,
-    "target_multiplier": 1.1,
+    "target_multiplier": 1.5,
     "min_score": 2,
     "disabled_strategies": [
       "EMA PULLBACK (Trend)",
@@ -62,6 +218,6 @@
       "LCID",
       "SNAP"
     ],
-    "favor_direction": "SELL"
+    "favor_direction": null
   }
 }

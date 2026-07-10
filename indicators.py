@@ -173,8 +173,13 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
     market = get_market_trend()
 
     # SELL fade: overextended up
-    fade_sell_ok = (market == 'bearish') or (market == 'neutral') or (market == 'bullish' and rsi > 80 and dist_from_ema > 8)
-    if dist_from_ema > 3 and rsi > 65 and fade_sell_ok:
+    # v3: In bull market, only short if EXTREMELY overextended (RSI>85 + dist>10%)
+    #     + require volume fading (rel_vol < 1.0 = buyers exhausted)
+    #     May 27 showed shorting at RSI 80-87 in bull market = all losses
+    fade_sell_ok = (market == 'bearish') or \
+                   (market == 'neutral' and rsi > 70) or \
+                   (market == 'bullish' and rsi > 85 and dist_from_ema > 10 and rel_vol < 1.0)
+    if dist_from_ema > 3 and rsi > 68 and fade_sell_ok:
         scalp_target = round(price - scalp_atr * 1.0, 2)
         signal = {
             "ticker": ticker,
@@ -191,25 +196,25 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
             ],
         }
     # BUY fade: oversold bounce (buying dips in bull market = with-trend!)
-    # IMPROVED: Add BB confirmation (price at/below lower BB) + Stochastic turning up
-    elif dist_from_ema < -3 and rsi < 40 and market != 'bearish' and bb_pct < 0.15:
-        # Extra confirmation: stochastic turning up from oversold
-        stoch_turning_up = stoch_k > prev_stoch_k and stoch_k < 30
-        if stoch_turning_up or rsi < 30:  # Very oversold OR stoch confirms
-            scalp_target = round(price + scalp_atr * 1.2, 2)  # Wider target (was 1.0)
+    # v3: Relaxed BB to 0.25 (was 0.15), removed stoch < 30 requirement
+    #     Added: stoch just needs to be turning up OR RSI < 35
+    elif dist_from_ema < -2.5 and rsi < 42 and market != 'bearish' and bb_pct < 0.25:
+        # Confirmation: stochastic turning up from any oversold level, or RSI very low
+        stoch_turning_up = stoch_k > prev_stoch_k
+        if stoch_turning_up or rsi < 35:  # Stoch turning up OR RSI deeply oversold
+            scalp_target = round(price + scalp_atr * 1.2, 2)
             signal = {
                 "ticker": ticker,
                 "signal": "BUY",
                 "strategy": "FADE (Oversold Bounce)",
                 "price": round(price, 2),
-                "stop_loss": round(price - scalp_atr * 0.8, 2),  # Tighter stop (was 1.0)
+                "stop_loss": round(price - scalp_atr * 0.8, 2),
                 "target": scalp_target,
                 "reasons": [
                     f"Price {abs(dist_from_ema):.1f}% below EMA20 — oversold",
                     f"RSI oversold at {rsi:.0f}",
-                    f"Price below lower BB (BB%: {bb_pct:.2f}) — extreme",
-                    f"Stoch turning up: {stoch_k:.0f}",
-                    f"Scalp target: ${scalp_target} (wider R:R)",
+                    f"Near lower BB (BB%: {bb_pct:.2f})",
+                    f"Stoch: {stoch_k:.0f} ({'turning up ↗' if stoch_turning_up else 'low'})",
                     f"Market trend: {market} — buying dip with trend",
                 ],
             }
@@ -501,11 +506,14 @@ def analyze_stock(df: pd.DataFrame, ticker: str) -> Optional[dict]:
     # ─── ADX Choppy Market Filter ────────────────────────────────────
     # Skip momentum/trend strategies in choppy (non-trending) markets
     # Only apply to trend-following strategies; mean-reversion (FADE) works in chop
+    # v3: Also BLOCK (not just penalize) trend strategies when ADX < 20
     if signal and adx < ADX_TREND_THRESHOLD:
         trend_strategies = ["GAP & GO", "EMA PULLBACK", "MACD CROSSOVER", "VOLUME BREAK", "OPENING RANGE", "BB SQUEEZE"]
         if any(s in signal.get("strategy", "") for s in trend_strategies):
+            if adx < 20:
+                # ADX < 20 = definitively choppy — block entirely
+                return None
             signal["reasons"].append(f"⚠️ ADX low ({adx:.0f}) — choppy market, lower confidence")
-            # Don't block, but penalize score
             signal["adx_penalty"] = True
 
     # ─── Risk/Reward Filter ──────────────────────────────────────────

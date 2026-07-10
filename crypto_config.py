@@ -21,14 +21,14 @@ LONGTERM_WATCHLIST = [
 
 # ─── Scalping Settings ───────────────────────────────────────────────────────
 SCALP_RSI_PERIOD = 7            # Shorter RSI for quick moves
-SCALP_RSI_OVERSOLD = 33
-SCALP_RSI_OVERBOUGHT = 67
+SCALP_RSI_OVERSOLD = 35         # Relaxed from 33 (was missing setups)
+SCALP_RSI_OVERBOUGHT = 65       # Relaxed from 67
 SCALP_EMA_FAST = 5
 SCALP_EMA_SLOW = 13
 SCALP_ATR_PERIOD = 7
-SCALP_ATR_STOP = 0.8           # Tight stop — cut losers fast
-SCALP_ATR_TARGET = 2.5         # Let winners run (optimized from 1.5)
-SCALP_MIN_VOLUME_MULT = 1.3    # Volume confirmation threshold
+SCALP_ATR_STOP = 1.0           # Wider stop — was 0.8 (too tight, getting stopped out)
+SCALP_ATR_TARGET = 2.0         # Slightly tighter target for higher hit rate (was 2.5)
+SCALP_MIN_VOLUME_MULT = 1.1    # Relaxed from 1.3 (crypto vol spikes less than stocks)
 SCALP_INTERVAL = "15m"         # 15-min candles
 SCALP_PERIOD = "5d"            # 5 days of 15-min data
 

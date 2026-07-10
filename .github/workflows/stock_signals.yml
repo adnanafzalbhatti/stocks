@@ -3,14 +3,18 @@ name: Stock Day Trading Signals
 on:
   schedule:
     # 9:30 AM US Eastern (13:30 UTC) — Monday to Friday
-    # Note: GitHub cron uses UTC. Adjust if you're in a different timezone.
+    # Also run at 9:25 AM as backup (GH Actions can be ~5min late)
+    - cron: '25 13 * * 1-5'
     - cron: '30 13 * * 1-5'
   workflow_dispatch:  # Manual trigger button
+
+# Prevent GitHub from disabling this workflow due to inactivity
+# GitHub disables scheduled workflows after 60 days of no repo activity
 
 jobs:
   stock-signals:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - name: Checkout code

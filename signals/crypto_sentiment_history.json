@@ -1518,5 +1518,4093 @@
     "consensus": "NO DATA",
     "bullish": 0,
     "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "BTC-USD",
+    "score": 0.83,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "ETH-USD",
+    "score": 0.0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "XRP-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "LINK-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "DOT-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "NEAR-USD",
+    "score": -0.88,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "RENDER-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 09:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "BTC-USD",
+    "score": 2.33,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "ETH-USD",
+    "score": 0.0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "XRP-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "DOT-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "NEAR-USD",
+    "score": 0.0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "RENDER-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 12:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "BTC-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "ETH-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "DOT-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "NEAR-USD",
+    "score": 0.0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "RENDER-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 15:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "BTC-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "ETH-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "DOT-USD",
+    "score": -2.0,
+    "consensus": "BEARISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "NEAR-USD",
+    "score": 0.0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 18:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "BTC-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "MIXED",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "NEAR-USD",
+    "score": 2.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-27 21:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 15:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 18:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-28 21:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 15:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 18:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-29 21:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-05-30 15:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-07 12:06",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:19",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:52",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:52",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:52",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:52",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 09:52",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 10:04",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-09 21:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-15 15:09",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-16 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-19 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "DOGE-USD",
+    "score": 3.0,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-22 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 09:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 12:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 15:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-24 18:00",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-25 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-26 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-06-28 09:02",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-07 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-08 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "DOGE-USD",
+    "score": 1.5,
+    "consensus": "BULLISH",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "DOT-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-09 09:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:02",
+    "ticker": "BTC-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:02",
+    "ticker": "ETH-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:20",
+    "ticker": "SOL-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:52",
+    "ticker": "XRP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:52",
+    "ticker": "DOGE-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:53",
+    "ticker": "ADA-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:53",
+    "ticker": "AVAX-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 09:53",
+    "ticker": "LINK-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "SHIB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "ARB-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "OP-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "NEAR-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "FET-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "RENDER-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
+  },
+  {
+    "timestamp": "2026-07-10 10:03",
+    "ticker": "INJ-USD",
+    "score": 0,
+    "consensus": "NO DATA",
+    "bullish": 0,
+    "bearish": 0
   }
 ]

@@ -1,0 +1,294 @@
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  📊 Daily Report - 2026-05-27 22:00
+============================================================
+
+[1/4] Evaluating pending signals...
+
+  📊 Evaluating 1 signal(s)...
+    ❌ ENPH (SELL): LOSS | P&L: -2.3% | Hit stop after initially moving in our favor — stop may be too tight
+
+[2/4] Running auto-improvement engine...
+
+[3/4] Generating learnings...
+
+[4/4] Building report...
+
+═════════════════════════════════════════════
+📊 DAILY REPORT — Day 15/15
+2026-05-27 22:00
+═════════════════════════════════════════════
+
+📅 TODAY'S RESULTS:
+  Signals: 4 evaluated
+  Wins: 0 | Losses: 4
+  Win Rate: 0.0%
+  ❌ ENPH (FADE (Overextended)) → -2.3%
+  ❌ BB (FADE (Overextended)) → -2.0%
+  ❌ INTU (GAP & GO (Breakdown)) → -2.6%
+  ❌ ENPH (FADE (Overextended)) → -2.3%
+
+─────────────────────────────────────────────
+📈 CUMULATIVE (All 27 trades):
+  Win Rate:      51.9% (14W / 13L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.37%
+  Profit Factor: 0.82 (gross wins / gross losses)
+  Expectancy:    -0.2% per trade
+
+🎯 TARGET: Profit Factor ≥ 2.0
+  [████████░░░░░░░░░░░░] PF 0.82 / 2.0
+  Win Rate: 51.9%
+  Days remaining: 0
+  ⚠️ Day 15 reached. PF: 0.82 | WR: 51.9%
+
+─────────────────────────────────────────────
+📋 STRATEGY BREAKDOWN:
+  ✅ FADE (Oversold Bounce): 72.7% (11 trades)
+  ✅ FADE (Overextended): 60.0% (10 trades)
+  ❌ EMA PULLBACK (Trend): 0.0% (3 trades) [DISABLED]
+  ❌ VOLUME BREAKOUT: 0.0% (1 trades)
+  ❌ OPENING RANGE (Gap Up): 0.0% (1 trades) [DISABLED]
+  ❌ GAP & GO (Breakdown): 0.0% (1 trades)
+
+─────────────────────────────────────────────
+🧠 AUTO-IMPROVEMENTS:
+  📈 Widened targets to 1.2x ATR (hit rate: 100%)
+
+─────────────────────────────────────────────
+⚙️ CURRENT PARAMETERS:
+  Target: 1.2x ATR
+  Stop: 1.0x ATR
+  Min Score: 2
+  Disabled: EMA PULLBACK (Trend), GAP & GO (Momentum), MACD CROSSOVER, STOCHASTIC REVERSAL, OPENING RANGE (Gap Up), OPENING RANGE (Gap Down)
+  Avoided Tickers: RGTI, JOBY, RIVN, LCID, SNAP
+  Direction Bias: None
+
+─────────────────────────────────────────────
+💡 LEARNINGS:
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+
+═════════════════════════════════════════════
+
+  [✓] Telegram message sent!
+
+  ✅ Daily report sent to Telegram.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  📊 Daily Report - 2026-05-28 22:00
+============================================================
+
+[1/4] Evaluating pending signals...
+  [i] No pending trades to evaluate
+
+[2/4] Running auto-improvement engine...
+
+[3/4] Generating learnings...
+
+[4/4] Building report...
+
+═════════════════════════════════════════════
+📊 DAILY REPORT — Day 15/15
+2026-05-28 22:00
+═════════════════════════════════════════════
+
+📅 TODAY'S RESULTS:
+  Signals: 0 evaluated
+  Wins: 0 | Losses: 0
+  Win Rate: 0%
+
+─────────────────────────────────────────────
+📈 CUMULATIVE (All 27 trades):
+  Win Rate:      51.9% (14W / 13L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.37%
+  Profit Factor: 0.82 (gross wins / gross losses)
+  Expectancy:    -0.2% per trade
+
+🎯 TARGET: Profit Factor ≥ 2.0
+  [████████░░░░░░░░░░░░] PF 0.82 / 2.0
+  Win Rate: 51.9%
+  Days remaining: 0
+  ⚠️ Day 15 reached. PF: 0.82 | WR: 51.9%
+
+─────────────────────────────────────────────
+📋 STRATEGY BREAKDOWN:
+  ✅ FADE (Oversold Bounce): 72.7% (11 trades)
+  ✅ FADE (Overextended): 60.0% (10 trades)
+  ❌ EMA PULLBACK (Trend): 0.0% (3 trades) [DISABLED]
+  ❌ VOLUME BREAKOUT: 0.0% (1 trades)
+  ❌ OPENING RANGE (Gap Up): 0.0% (1 trades) [DISABLED]
+  ❌ GAP & GO (Breakdown): 0.0% (1 trades)
+
+─────────────────────────────────────────────
+🧠 AUTO-IMPROVEMENTS:
+  📈 Widened targets to 1.3x ATR (hit rate: 100%)
+
+─────────────────────────────────────────────
+⚙️ CURRENT PARAMETERS:
+  Target: 1.3x ATR
+  Stop: 1.0x ATR
+  Min Score: 2
+  Disabled: EMA PULLBACK (Trend), GAP & GO (Momentum), MACD CROSSOVER, STOCHASTIC REVERSAL, OPENING RANGE (Gap Up), OPENING RANGE (Gap Down)
+  Avoided Tickers: RGTI, JOBY, RIVN, LCID, SNAP
+  Direction Bias: None
+
+─────────────────────────────────────────────
+💡 LEARNINGS:
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+
+═════════════════════════════════════════════
+
+  [✓] Telegram message sent!
+
+  ✅ Daily report sent to Telegram.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  📊 Daily Report - 2026-05-29 22:00
+============================================================
+
+[1/4] Evaluating pending signals...
+  [i] No pending trades to evaluate
+
+[2/4] Running auto-improvement engine...
+
+[3/4] Generating learnings...
+
+[4/4] Building report...
+
+═════════════════════════════════════════════
+📊 DAILY REPORT — Day 15/15
+2026-05-29 22:00
+═════════════════════════════════════════════
+
+📅 TODAY'S RESULTS:
+  Signals: 0 evaluated
+  Wins: 0 | Losses: 0
+  Win Rate: 0%
+
+─────────────────────────────────────────────
+📈 CUMULATIVE (All 27 trades):
+  Win Rate:      51.9% (14W / 13L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.37%
+  Profit Factor: 0.82 (gross wins / gross losses)
+  Expectancy:    -0.2% per trade
+
+🎯 TARGET: Profit Factor ≥ 2.0
+  [████████░░░░░░░░░░░░] PF 0.82 / 2.0
+  Win Rate: 51.9%
+  Days remaining: 0
+  ⚠️ Day 15 reached. PF: 0.82 | WR: 51.9%
+
+─────────────────────────────────────────────
+📋 STRATEGY BREAKDOWN:
+  ✅ FADE (Oversold Bounce): 72.7% (11 trades)
+  ✅ FADE (Overextended): 60.0% (10 trades)
+  ❌ EMA PULLBACK (Trend): 0.0% (3 trades) [DISABLED]
+  ❌ VOLUME BREAKOUT: 0.0% (1 trades)
+  ❌ OPENING RANGE (Gap Up): 0.0% (1 trades) [DISABLED]
+  ❌ GAP & GO (Breakdown): 0.0% (1 trades)
+
+─────────────────────────────────────────────
+🧠 AUTO-IMPROVEMENTS:
+  📈 Widened targets to 1.4x ATR (hit rate: 100%)
+
+─────────────────────────────────────────────
+⚙️ CURRENT PARAMETERS:
+  Target: 1.4x ATR
+  Stop: 1.0x ATR
+  Min Score: 2
+  Disabled: EMA PULLBACK (Trend), GAP & GO (Momentum), MACD CROSSOVER, STOCHASTIC REVERSAL, OPENING RANGE (Gap Up), OPENING RANGE (Gap Down)
+  Avoided Tickers: RGTI, JOBY, RIVN, LCID, SNAP
+  Direction Bias: None
+
+─────────────────────────────────────────────
+💡 LEARNINGS:
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+
+═════════════════════════════════════════════
+
+  [✓] Telegram message sent!
+
+  ✅ Daily report sent to Telegram.
+/Users/adnanafzal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+============================================================
+  📊 Daily Report - 2026-06-09 22:00
+============================================================
+
+[1/4] Evaluating pending signals...
+  [i] No pending trades to evaluate
+
+[2/4] Running auto-improvement engine...
+
+[3/4] Generating learnings...
+
+[4/4] Building report...
+
+═════════════════════════════════════════════
+📊 DAILY REPORT — Day 15/15
+2026-06-09 22:00
+═════════════════════════════════════════════
+
+📅 TODAY'S RESULTS:
+  Signals: 0 evaluated
+  Wins: 0 | Losses: 0
+  Win Rate: 0%
+
+─────────────────────────────────────────────
+📈 CUMULATIVE (All 27 trades):
+  Win Rate:      51.9% (14W / 13L)
+  Avg Win:       +1.81%
+  Avg Loss:      -2.37%
+  Profit Factor: 0.82 (gross wins / gross losses)
+  Expectancy:    -0.2% per trade
+
+🎯 TARGET: Profit Factor ≥ 2.0
+  [████████░░░░░░░░░░░░] PF 0.82 / 2.0
+  Win Rate: 51.9%
+  Days remaining: 0
+  ⚠️ Day 15 reached. PF: 0.82 | WR: 51.9%
+
+─────────────────────────────────────────────
+📋 STRATEGY BREAKDOWN:
+  ✅ FADE (Oversold Bounce): 72.7% (11 trades)
+  ✅ FADE (Overextended): 60.0% (10 trades)
+  ❌ EMA PULLBACK (Trend): 0.0% (3 trades) [DISABLED]
+  ❌ VOLUME BREAKOUT: 0.0% (1 trades)
+  ❌ OPENING RANGE (Gap Up): 0.0% (1 trades) [DISABLED]
+  ❌ GAP & GO (Breakdown): 0.0% (1 trades)
+
+─────────────────────────────────────────────
+🧠 AUTO-IMPROVEMENTS:
+  📈 Widened targets to 1.5x ATR (hit rate: 100%)
+
+─────────────────────────────────────────────
+⚙️ CURRENT PARAMETERS:
+  Target: 1.5x ATR
+  Stop: 1.0x ATR
+  Min Score: 2
+  Disabled: EMA PULLBACK (Trend), GAP & GO (Momentum), MACD CROSSOVER, STOCHASTIC REVERSAL, OPENING RANGE (Gap Up), OPENING RANGE (Gap Down)
+  Avoided Tickers: RGTI, JOBY, RIVN, LCID, SNAP
+  Direction Bias: None
+
+─────────────────────────────────────────────
+💡 LEARNINGS:
+  • DISABLE: 'EMA PULLBACK (Trend)' has only 0.0% win rate over 3 trades. Consider disabling.
+  • BOOST: 'FADE (Oversold Bounce)' has 72.7% win rate! Prioritize these setups.
+
+═════════════════════════════════════════════
+
+  [✓] Telegram message sent!
+
+  ✅ Daily report sent to Telegram.

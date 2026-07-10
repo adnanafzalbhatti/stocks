@@ -1,0 +1,17 @@
+name: Keep Alive
+
+# GitHub disables scheduled workflows after 60 days of no repo activity.
+# This workflow runs weekly to keep the repo "active" and prevent that.
+
+on:
+  schedule:
+    - cron: '0 12 * * 1'  # Every Monday at noon UTC
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Keep alive
+        run: echo "Keepalive ping - $(date)"

@@ -1,0 +1,66 @@
+
+═══════════════════════════════════════════════════════
+  📊 DAY TRADING SIGNALS - 2026-07-03 10:37
+═══════════════════════════════════════════════════════
+
+
+──────────────────────────────────────────────────
+🟢 BUY Signal #1: RIOT
+   Strategy: FADE (Oversold Bounce)
+──────────────────────────────────────────────────
+  ⏰ SCALP: 9:30 AM - 11:00 AM (EXIT by 11 AM!)
+  
+  Action:       Buy/Long at market open
+  Entry:        $22.11
+  Stop Loss:    $21.5 (risk: $0.61)
+  Target:       $23.03 (reward: $0.92)
+  Risk/Reward:  1:1.51
+  RSI:          34.8
+  ADX:          29.4 (trending)
+  Stoch %K:     6.1
+  BB Width:     26.29%
+  ATR:          $0.77
+  
+  📋 SCALP PLAN:
+    1. Enter at 9:30-9:35 AM at market price
+    2. Set stop-loss at $21.5 IMMEDIATELY
+    3. Trail stop: move to breakeven after +0.5% move
+    4. Take full profit at $23.03
+    5. If target not hit by 10:50 AM, close at market
+    6. DO NOT HOLD past 11:00 AM — this is a scalp!
+
+  Reasons:
+    • Price 15.9% below EMA20 — oversold
+    • RSI oversold at 35
+    • Price below lower BB (BB%: -0.15) — extreme
+    • Stoch turning up: 6
+    • Scalp target: $23.03 (wider R:R)
+    • Market trend: bullish — buying dip with trend
+    • Positive news sentiment (0.4)
+
+  📰 News: The U.S. at 250: Terminally Ill or Just Very Sick?
+
+
+══════════════════════════════════════════════════
+  🔥 PRE-MARKET MOVERS
+══════════════════════════════════════════════════
+
+  MSTR   ↑ +7.9%  Vol: 0.9x  $100.77
+  RIOT   ↓ -7.7%  Vol: 0.9x  $22.11
+  TSLA   ↓ -7.5%  Vol: 1.5x  $393.45
+  MARA   ↓ -7.3%  Vol: 1.1x  $12.4
+  ARM    ↓ -6.6%  Vol: 1.1x  $315.28
+  MU     ↓ -5.5%  Vol: 1.0x  $975.56
+  META   ↓ -4.9%  Vol: 0.9x  $582.9
+  AAPL   ↑ +4.8%  Vol: 0.7x  $308.63
+  NFLX   ↑ +4.7%  Vol: 1.1x  $77.65
+  IONQ   ↓ -4.4%  Vol: 0.6x  $49.12
+
+
+══════════════════════════════════════════════════
+⚠️  RISK MANAGEMENT RULES:
+  • Never risk more than 1-2% of capital per trade
+  • Always use stop-loss orders
+  • Exit all positions by 11:00 AM
+  • Max 3 trades per day
+══════════════════════════════════════════════════
